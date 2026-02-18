@@ -25,6 +25,7 @@ function ListadoPosiciones({ posiciones, candidato }) {
           body: JSON.stringify({
             uuid: candidato.uuid,
             jobId: idTrabajo,
+              applicationId: candidato.applicationId,  
             candidateId: candidato.candidateId,
             repoUrl: repositorios[idTrabajo],
           }),
